@@ -42,7 +42,7 @@ int main()
             }
             else
             {
-                int nuevos = ingreso_datos(nombres, precios, cantidad, 10); 
+                int nuevos = ingreso_datos(nombres, precios, cantidad); 
 
                 cantidad += nuevos;
             }
